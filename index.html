@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>meshNest</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: #0d1326;
+    color: #e8ecf6;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 72px 24px 96px; }
+  .brand { display: flex; align-items: center; gap: 16px; margin-bottom: 32px; }
+  .brand img { width: 64px; height: 64px; }
+  .brand h1 { font-size: 34px; margin: 0; font-weight: 700; }
+  .brand h1 span { color: #4d8dff; }
+  p.lead { font-size: 18px; color: #aab4cc; }
+  .links { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 36px; }
+  a.btn {
+    display: inline-block; padding: 12px 22px; border-radius: 10px;
+    background: #1a2540; color: #e8ecf6; text-decoration: none; font-weight: 600;
+    border: 1px solid #2a3a63; transition: background .15s ease;
+  }
+  a.btn:hover { background: #243358; }
+  ul.features { color: #c4cce0; padding-left: 20px; }
+  footer { margin-top: 64px; color: #6b7693; font-size: 14px; }
+  footer a { color: #4d8dff; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">
+      <img src="logo.png" alt="meshNest logo" />
+      <h1>mesh<span>Nest</span></h1>
+    </div>
+    <p class="lead">A local-first library for your 3D printing files. Point it at a folder of
+      <code>.stl</code> and <code>.3mf</code> models and meshNest renders clean previews,
+      extracts geometry details, and builds a searchable catalog — all on your Mac.</p>
+
+    <ul class="features">
+      <li>Fast 3D previews for STL and 3MF files</li>
+      <li>Automatic geometry info (dimensions, triangles, and more)</li>
+      <li>Semantic search powered by an on-device model</li>
+      <li>Optional AI descriptions via your own OpenAI, Gemini, or Ollama account</li>
+      <li>Private by design — your files stay on your Mac</li>
+    </ul>
+
+    <div class="links">
+      <a class="btn" href="privacy.html">Privacy Policy</a>
+      <a class="btn" href="support.html">Support</a>
+    </div>
+
+    <footer>
+      &copy; 2026 Gustavo Warmling Teixeira ·
+      <a href="mailto:gustavovwt@gmail.com">gustavovwt@gmail.com</a>
+    </footer>
+  </div>
+</body>
+</html>
